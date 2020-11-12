@@ -1,7 +1,4 @@
-How do you win? 
-by hitting the score limit
 
- 
 How do you lose? 
 by dying to many times 
 
@@ -15,7 +12,8 @@ player and enemy
  
 
 How does each sprite behave?  
-the way it should
+playersprite moves up an around the canvas dodging the cars
+cars move on the screen left to right 
  
 
 What variables/ constants will you need?  
